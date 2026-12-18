@@ -1,0 +1,13 @@
+{
+  "minimal_vector": {
+    "profiles": {
+      "P-U31": {
+        "P": "00f32d5f39228d13f36fcd1f6ecadb196f79c5b60c97e1742fb42b80d619e46d8bf517c0f9d20ce43b59dd7f570009516f303fd94b48a72c4ac62206ff49fcddc6ea",
+        "S": "98bc2eaaad1909d8b65117ce1986daf44796740549031fced5d5bda79ab36774f0629f9c337be37ad4e11c2bb5c77623",
+        "spk": "5220e58b635e979c4039760acf7614992fa60c4f253196b052f1fedb5f057ecef134",
+        "recovery": "310198bc2eaaad1909d8b65117ce1986daf44796740549031fced5d5bda79ab36774f0629f9c337be37ad4e11c2bb5c77623ac",
+        "recovery_control": "c3e9eda1ed9f22fb441e0ff2fc9c9565ff9e3d9dd6fbae66f7732abae2a4a496c2"
+      }
+    }
+  }
+}
